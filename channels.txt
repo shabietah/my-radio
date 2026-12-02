@@ -11,3 +11,15 @@ Asura Radio|https://a7.asurahosting.com:8140/radio.mp3|R
 Canstream UK|https://radio.canstream.co.uk:8115/live.mp3|R
 Zeno Hindi Radio|https://stream.zeno.fm/d22wrdbst5quv.mp3|R
 Oye Radio|https://stream.oye.radio/listen/oye_radio/radio.mp3|R
+Vividh Bharati|https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8|R
+AIR FM Gold|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8|R
+AIR News 24x7|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio00264kbps.m3u8|R
+AIR FM Rainbow|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00464kbps.m3u8|R
+AIR Raagam|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio139/hlspbaudio13964kbps.m3u8|R
+Radio Mirchi 98.3|https://eu8.fastcast4u.com/proxy/clyedupq?mp=/1|R
+Bollywood Evergreen|https://stream.zeno.fm/0r0xa792kwzuv|R
+90s Bollywood Hits|https://stream.zeno.fm/2y28722828quv|R
+Retro Bollywood|https://stream.zeno.fm/6080282828quv|R
+Kishore Kumar Hits|https://stream.zeno.fm/0182828282quv|R
+Urdunama Quint|https://feeds.megaphone.fm/ISP1112733809|P
+Radio Udaan|https://stream.radioudaan.com/listen/radio_udaan/radio.mp3|R
