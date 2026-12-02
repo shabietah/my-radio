@@ -1,0 +1,13 @@
+BBC Dinbhar|https://podcasts.files.bbci.co.uk/p09ds7zx.rss|P
+Teen Taal|https://www.spreaker.com/show/4688572/episodes/feed|P
+Vivechana|https://podcasts.files.bbci.co.uk/p0552909.rss|P
+Puliyabaazi|https://anchor.fm/s/13c40140/podcast/rss|P
+Storybox|https://www.spreaker.com/show/5662348/episodes/feed|P
+Bhay Originals|https://anchor.fm/s/463f7b7c/podcast/rss|P
+NHK Hindi News|https://www3.nhk.or.jp/rj/podcast/rss/hindi.xml|P
+Kahani Zindagi Ki|https://podcasts.files.bbci.co.uk/p060080n.rss|P
+Bombay Beats|https://strmreg.1.fm/bombaybeats_mobile_mp3|R
+Asura Radio|https://a7.asurahosting.com:8140/radio.mp3|R
+Canstream UK|https://radio.canstream.co.uk:8115/live.mp3|R
+Zeno Hindi Radio|https://stream.zeno.fm/d22wrdbst5quv.mp3|R
+Oye Radio|https://stream.oye.radio/listen/oye_radio/radio.mp3|R
