@@ -1,25 +1,26 @@
 BBC Dinbhar|https://podcasts.files.bbci.co.uk/p09ds7zx.rss|P
-Teen Taal|https://www.spreaker.com/show/4688572/episodes/feed|P
 Vivechana|https://podcasts.files.bbci.co.uk/p0552909.rss|P
-Puliyabaazi|https://anchor.fm/s/13c40140/podcast/rss|P
 Storybox|https://www.spreaker.com/show/5662348/episodes/feed|P
-Bhay Originals|https://anchor.fm/s/463f7b7c/podcast/rss|P
 NHK Hindi News|https://www3.nhk.or.jp/rj/podcast/rss/hindi.xml|P
-Kahani Zindagi Ki|https://podcasts.files.bbci.co.uk/p060080n.rss|P
-Bombay Beats|https://strmreg.1.fm/bombaybeats_mobile_mp3|R
 Asura Radio|https://a7.asurahosting.com:8140/radio.mp3|R
-Canstream UK|https://radio.canstream.co.uk:8115/live.mp3|R
-Zeno Hindi Radio|https://stream.zeno.fm/d22wrdbst5quv.mp3|R
 Oye Radio|https://stream.oye.radio/listen/oye_radio/radio.mp3|R
 Vividh Bharati|https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8|R
-AIR FM Gold|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8|R
-AIR News 24x7|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio002/hlspbaudio00264kbps.m3u8|R
-AIR FM Rainbow|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio00464kbps.m3u8|R
-AIR Raagam|https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio139/hlspbaudio13964kbps.m3u8|R
-Radio Mirchi 98.3|https://eu8.fastcast4u.com/proxy/clyedupq?mp=/1|R
 Bollywood Evergreen|https://stream.zeno.fm/0r0xa792kwzuv|R
 90s Bollywood Hits|https://stream.zeno.fm/2y28722828quv|R
 Retro Bollywood|https://stream.zeno.fm/6080282828quv|R
 Kishore Kumar Hits|https://stream.zeno.fm/0182828282quv|R
 Urdunama Quint|https://feeds.megaphone.fm/ISP1112733809|P
 Radio Udaan|https://stream.radioudaan.com/listen/radio_udaan/radio.mp3|R
+Kabhi Bewafa Na Kehna|https://feeds.acast.com/public/shows/6942b125f46fd490ce5047b9|P
+Radio Mirchi|http://162.244.80.118:9460/stream.mp3|R
+Radio Gana|https://sp14.instainternet.com/8044/stream|R
+Radio SD|http://http://uk2.internet-radio.com:8066/stream?listening-from-radio-garden=1657423901|R
+Radio Mirchi Bay|https://playerservices.streamtheworld.com/api/livestream-redirect/SFO_HIN_PSTAAC.aac|R
+Radio 90.5 FM|https://ice42.securenetsystems.net/CR90|R
+Gazal Radio|https://streaming.webhostnepal.com/8018/stream|R
+All 4 Masti|http://stream.zeno.fm/bahhkuge5zhvv|R
+Radio Rimjhim|https://streamasiacdn.atc-labs.com/radiorimjhim.aac|R
+MixfyEvergreenHits|https://server.mixify.in:8010/|R
+Aivox|https://usa14.fastcast4u.com/proxy/aivox?mp=/1|R
+Radio Saptrang|https://stream-58.zeno.fm/ttcsc4tf8yzuv|R
+Humsufar|https://ice2.securenetsystems.net/HUMSAFAR|R
