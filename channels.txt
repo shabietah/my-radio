@@ -12,11 +12,7 @@ StoryJam|https://anchor.fm/s/1f724d58/podcast/rss|P
 Hindi Aawaz|https://anchor.fm/s/1454b0c8/podcast/rss|P
 Kabhi Bewafa Na Kehna|https://feeds.acast.com/public/shows/6942b125f46fd490ce5047b9|P
 Asura Radio|https://a7.asurahosting.com:8140/radio.mp3|R
-Oye Radio|https://stream.oye.radio/listen/oye_radio/radio.mp3|R
 Bollywood Evergreen|https://stream.zeno.fm/0r0xa792kwzuv|R
-90s Bollywood Hits|https://stream.zeno.fm/2y28722828quv|R
-Retro Bollywood|https://stream.zeno.fm/6080282828quv|R
-Kishore Kumar Hits|https://stream.zeno.fm/0182828282quv|R
 Urdunama Quint|https://feeds.megaphone.fm/ISP1112733809|P
 Radio Udaan|https://stream.radioudaan.com/listen/radio_udaan/radio.mp3|R
 Radio Mirchi|http://162.244.80.118:9460/stream.mp3|R
