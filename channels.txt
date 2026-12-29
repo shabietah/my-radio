@@ -1,15 +1,19 @@
 BBC Dinbhar|https://podcasts.files.bbci.co.uk/p09ds7zx.rss|P
-Vivechana|https://podcasts.files.bbci.co.uk/p0552909.rss|P
+BBC Vivechana|https://podcasts.files.bbci.co.uk/p0552909.rss|P
+BBC DuniyaJahan|https://podcasts.files.bbci.co.uk/p05525mc.rss|P
+BBC Investigation|https://podcasts.files.bbci.co.uk/p0lcbcc5.rss|P
+Aajtak Teen Taal|https://www.spreaker.com/show/4688572/episodes/feed|P
 Storybox|https://www.spreaker.com/show/5662348/episodes/feed|P
 NHK Hindi News|https://www3.nhk.or.jp/rj/podcast/rss/hindi.xml|P
 HINDIE MUSIC PODCAST|https://feeds.soundcloud.com/users/soundcloud:users:367142/sounds.rss|P
 Hindi Stories|https://feeds.redcircle.com/7f972f1b-0081-423d-8bcd-06204b726cec|P
-The Horror Show by Karnik|https://anchor.fm/s/5f326388/podcast/rss|P
+TheHorrorShowbyKarnik|https://anchor.fm/s/5f326388/podcast/rss|P
 LaaL Chashma - Hindi Stories|https://anchor.fm/s/123d2400/podcast/rss|P
 Puliyabaazi|https://api.substack.com/feed/podcast/2385534.rss|P
 Urdu Quran Tafseer - Moulana Abdul Aleem Khateeb Nadwi|https://anchor.fm/s/fa8e0184/podcast/rss|P
 StoryJam|https://anchor.fm/s/1f724d58/podcast/rss|P
 Hindi Aawaz|https://anchor.fm/s/1454b0c8/podcast/rss|P
+HindiStories&Novel|https://anchor.fm/s/5b5d7400/podcast/rss|P
 Kabhi Bewafa Na Kehna|https://feeds.acast.com/public/shows/6942b125f46fd490ce5047b9|P
 Asura Radio|https://a7.asurahosting.com:8140/radio.mp3|R
 Bollywood Evergreen|https://stream.zeno.fm/0r0xa792kwzuv|R
